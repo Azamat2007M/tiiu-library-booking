@@ -43,8 +43,3 @@ npm run dev
 ```
 Open [http://localhost:3000](http://localhost:3000) in your browser.
 
----
-
-## 3. Initial Default Credentials
-- **Username:** `admin`
-- **Password:** `admin123`
